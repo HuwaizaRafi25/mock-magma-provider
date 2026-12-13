@@ -1,0 +1,15 @@
+{
+  "name": "magma-mock-provider",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone MAGMA Open API v2 Mock Provider for RAKSA QA & Scenario Testing",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
